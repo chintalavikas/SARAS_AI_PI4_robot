@@ -227,7 +227,7 @@ Please download them manually using the commands above.
 
 ## Robot Images
 
-![alt text](<saras architecture.png>) ![alt text](<saras robot.png>)
+![alt text](<saras architecture.png>) ![alt text](<saras robot.png>) ![alt text](<>)
 
 
 
