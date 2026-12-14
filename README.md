@@ -227,7 +227,7 @@ Please download them manually using the commands above.
 
 ## Robot Images
 
-![alt text](<saras architecture.png>) ![alt text](<saras robot.png>) ![alt text](<>)
+![alt text](<saras architecture.png>) ![alt text](<saras robot.png>) ![alt text](<https://github.com/chintalavikas/SARAS_AI_PI4_robot/blob/02fa56dcaf20d34a3dfc83d10be40f6b28013f78/saras%20photo%20.jpg>)
 
 
 
